@@ -1,0 +1,4 @@
+def fun1():
+    print("hey python")
+print("hey java")
+fun1() 
